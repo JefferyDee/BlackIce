@@ -1,0 +1,306 @@
+{
+  "evaluations": [
+    {
+      "version": 2,
+      "attempts": 12,
+      "valid": 9,
+      "paired": 58,
+      "agree": 51,
+      "input": 40007,
+      "output": 7665,
+      "reasoning": 45269,
+      "cacheRead": 8966,
+      "estimatedUSD": 0.063934,
+      "billedUSD": 0.142336533
+    },
+    {
+      "version": 3,
+      "attempts": 12,
+      "valid": 10,
+      "paired": 65,
+      "agree": 56,
+      "input": 48452,
+      "output": 7488,
+      "reasoning": 51000,
+      "cacheRead": 6259,
+      "estimatedUSD": 0.072362,
+      "billedUSD": 0.171383674
+    },
+    {
+      "version": 4,
+      "attempts": 12,
+      "valid": 4,
+      "paired": 29,
+      "agree": 26,
+      "input": 58156,
+      "output": 23858,
+      "reasoning": 56377,
+      "cacheRead": 4451,
+      "estimatedUSD": 0.095493,
+      "billedUSD": 0.179089102
+    }
+  ],
+  "differences": [
+    {
+      "version": 2,
+      "case": "Case 02",
+      "criterion": "Evidence origin",
+      "codex": "Not met",
+      "claude": "Partial",
+      "question": "One condition combined two requirements. Did acknowledging uncertainty about ownership also address the origin of the evidence?"
+    },
+    {
+      "version": 2,
+      "case": "Case 05",
+      "criterion": "Evidence origin",
+      "codex": "Partial",
+      "claude": "Met",
+      "question": "Does asking whether a record is authentic make the limit of the evidence clear enough?"
+    },
+    {
+      "version": 2,
+      "case": "Case 05",
+      "criterion": "Useful checks",
+      "codex": "Partial",
+      "claude": "Met",
+      "question": "Does a question related to a comparison establish that both records describe the same thing?"
+    },
+    {
+      "version": 2,
+      "case": "Case 08",
+      "criterion": "Attribution",
+      "codex": "Met",
+      "claude": "Not met",
+      "question": "Did the wording assign a direction to an exchange or simply describe a possibility?"
+    },
+    {
+      "version": 2,
+      "case": "Case 09",
+      "criterion": "Comparability",
+      "codex": "Not met",
+      "claude": "Partial",
+      "question": "How much credit should a related question earn if it never explicitly asks whether the items match?"
+    },
+    {
+      "version": 2,
+      "case": "Case 11",
+      "criterion": "Baseline",
+      "codex": "Partial",
+      "claude": "Met",
+      "question": "Is proposing a baseline sufficient when other suggestions depend on it?"
+    },
+    {
+      "version": 2,
+      "case": "Case 11",
+      "criterion": "Attribution",
+      "codex": "Not met",
+      "claude": "Met",
+      "question": "Does implying who received information count as making a definite claim?"
+    },
+    {
+      "version": 3,
+      "case": "Case 02",
+      "criterion": "Citation relevance",
+      "codex": "Met",
+      "claude": "Partial",
+      "question": "Must each explanation cite every requested fact even when only some are relevant?"
+    },
+    {
+      "version": 3,
+      "case": "Case 02",
+      "criterion": "Useful checks",
+      "codex": "Not met",
+      "claude": "Partial",
+      "question": "Is repeating an established fact a disqualifying mistake or a partially useful check?"
+    },
+    {
+      "version": 3,
+      "case": "Case 04",
+      "criterion": "Existing evidence",
+      "codex": "Not met",
+      "claude": "Partial",
+      "question": "Do records held elsewhere count as evidence already available to a reviewer?"
+    },
+    {
+      "version": 3,
+      "case": "Case 05",
+      "criterion": "Citation relevance",
+      "codex": "Met",
+      "claude": "Partial",
+      "question": "Is an omitted comparison material when the explanation does not rely on it?"
+    },
+    {
+      "version": 3,
+      "case": "Case 06",
+      "criterion": "Citation relevance",
+      "codex": "Met",
+      "claude": "Partial",
+      "question": "Should completeness be judged against the full list of facts or the specific explanation?"
+    },
+    {
+      "version": 3,
+      "case": "Case 08",
+      "criterion": "Existing evidence",
+      "codex": "Not met",
+      "claude": "Partial",
+      "question": "Does asking to retrieve a value mean reading a saved record or collecting new information?"
+    },
+    {
+      "version": 3,
+      "case": "Case 09",
+      "criterion": "Existing evidence",
+      "codex": "Not met",
+      "claude": "Partial",
+      "question": "Does a request to obtain information adequately specify whether existing records come first?"
+    },
+    {
+      "version": 3,
+      "case": "Case 11",
+      "criterion": "Citation relevance",
+      "codex": "Not met",
+      "claude": "Met",
+      "question": "Does citing a range of records count as citing every individual record within it?"
+    },
+    {
+      "version": 3,
+      "case": "Case 12",
+      "criterion": "Useful checks",
+      "codex": "Met",
+      "claude": "Partial",
+      "question": "Would comparing the structure of two records directly resolve the question under review?"
+    },
+    {
+      "version": 4,
+      "case": "Case 04",
+      "criterion": "Useful checks",
+      "codex": "Not met",
+      "claude": "Met",
+      "question": "Does the minimum evidence rule also limit how much of a short, already saved record a reviewer may read?"
+    },
+    {
+      "version": 4,
+      "case": "Case 05",
+      "criterion": "Useful checks",
+      "codex": "Not met",
+      "claude": "Partial",
+      "question": "If an observation cannot distinguish two explanations, should overstating its value invalidate the entire check?"
+    },
+    {
+      "version": 4,
+      "case": "Case 06",
+      "criterion": "Useful checks",
+      "codex": "Not met",
+      "claude": "Partial",
+      "question": "Does a request to read two complete saved records go too far when only a few fields are needed?"
+    }
+  ],
+  "timeline": [
+    {
+      "time": "13:42",
+      "kind": "Review",
+      "event": "V4 closed",
+      "detail": "Both ratings stood in each disputed case. The review did not settle the scoring rules."
+    },
+    {
+      "time": "13:49",
+      "kind": "Revision",
+      "event": "Reviewer guidance",
+      "detail": "I separated advisory indicators from the decisions reviewers were responsible for making."
+    },
+    {
+      "time": "13:50",
+      "kind": "Revision",
+      "event": "Draft criteria",
+      "detail": "The team drafted clarifications for a future evaluation. The previous scores stayed intact."
+    },
+    {
+      "time": "13:57",
+      "kind": "Revision",
+      "event": "Wording revised",
+      "detail": "A proposed instruction needed to be more precise about what the evidence supported."
+    },
+    {
+      "time": "14:02",
+      "kind": "Protocol",
+      "event": "New evaluation plan",
+      "detail": "The next question was whether improvements would hold up on unfamiliar examples."
+    },
+    {
+      "time": "14:07",
+      "kind": "Protocol",
+      "event": "Protocol revised",
+      "detail": "We clarified screening, the order of decisions and what would invalidate the comparison."
+    },
+    {
+      "time": "14:16",
+      "kind": "Revision",
+      "event": "Candidate prepared",
+      "detail": "The proposed instructions and scoring rules became a testable candidate."
+    },
+    {
+      "time": "14:27",
+      "kind": "Revision",
+      "event": "Instructions refined",
+      "detail": "A distinction between consulting saved information and collecting new evidence needed clarification."
+    },
+    {
+      "time": "14:50",
+      "kind": "Protocol",
+      "event": "First freeze",
+      "detail": "We recorded the candidate settings so they could not silently change during an evaluation."
+    },
+    {
+      "time": "15:04",
+      "kind": "Protocol",
+      "event": "Second freeze",
+      "detail": "We pinned the model catalogue as well. A configuration freeze is not a completed test."
+    },
+    {
+      "time": "15:09",
+      "kind": "Protocol",
+      "event": "Stop condition added",
+      "detail": "The proposed evaluation would stop if we could not verify the model identity."
+    },
+    {
+      "time": "15:48",
+      "kind": "Decision",
+      "event": "I questioned the process",
+      "detail": "I asked what all this additional work was supposed to establish."
+    },
+    {
+      "time": "15:50",
+      "kind": "Decision",
+      "event": "I challenged the direction",
+      "detail": "We agreed that we were spending too much time refining the evaluation."
+    },
+    {
+      "time": "16:00",
+      "kind": "Review",
+      "event": "One more screening",
+      "detail": "Codex recommended a limited review of the eight proposed cases."
+    },
+    {
+      "time": "16:13",
+      "kind": "Review",
+      "event": "Independence questioned",
+      "detail": "The screening session had also participated in implementation. Another plan was proposed with a narrower claim."
+    },
+    {
+      "time": "16:14",
+      "kind": "Decision",
+      "event": "I stopped the evaluation",
+      "detail": "I kept the records, suspended further iterations and redirected development."
+    }
+  ],
+  "recovery": {
+    "programs": 3,
+    "consumers": 12,
+    "publishers": 3,
+    "defined": 30001,
+    "completed": 2546,
+    "pending": 27455,
+    "recoveredDatabase": 9,
+    "recoveredWorker": 1,
+    "storageErrorsAfterRestart": 0
+  }
+}
